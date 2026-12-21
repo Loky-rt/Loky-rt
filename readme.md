@@ -2,7 +2,7 @@
 
 ### Red Team Operator | Offensive Security Researcher | Tool Developer
 
-Operador del Equipo Rojo especializado en el funcionamiento interno de Windows and Linux, investigación de técnicas de evasión y desarrollo de herramientas ofensivas. Creación de implantes C2, sistemas para eludir EDR y herramientas de movimiento lateral
+Red Team Operator specializing in Windows and Linux internals, research into evasion techniques, and offensive tool development. Experienced in developing C2 implants, EDR evasion systems, and lateral movement tools.
 
 ---
 
